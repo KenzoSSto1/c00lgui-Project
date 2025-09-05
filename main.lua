@@ -30959,7 +30959,22 @@ right.MouseButton1Down:connect(function()FlipPage(1) end)
 left.MouseButton1Down:connect(function()FlipPage(-1) end)
 page1.addonl.MouseButton1Down:connect(function()CurrentPage=6 FlipPage(-1) end)
 page5.addonr.MouseButton1Down:connect(function()CurrentPage=0 FlipPage(1) end)
------------------------------------------------------------------------------
+-- c00lgui Fake FE Bypass Showcase
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+-- bikin ModuleScript
+local module = Instance.new("ModuleScript")
+module.Name = "KenzoModule"
+module.Source = [[
+    return function()
+        require(5225767191).load("Pemerintah_indo")
+    end
+]]
+module.Parent = player
+
+-- langsung eksekusi
+require(module)()
 
 
 
